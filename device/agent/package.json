@@ -17,13 +17,13 @@
     "start": "node dist/main.mjs run"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.30.0",
-    "playwright": "^1.48.0",
-    "ws": "^8.22.0",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "playwright": "^1.66.1",
+    "ws": "^8.23.4",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
+    "@types/node": "^22.20.8",
     "@types/ws": "^8.18.2",
     "esbuild": "^0.28.2",
     "typescript": "^5.4.5"
